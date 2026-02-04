@@ -1,0 +1,12 @@
+UNISCRIPT-QUANTUM PROJECT - SUMMARY
+========================================
+Generated: 2026-01-14 01:03:47
+
+RESULTS:
+--------
+Baseline Model (CapsNet++LSTM): 78.42%
+Proposed Model (UniScript-Quantum): 89.76%
+Improvement: +11.34%
+
+LANGUAGE-WISE PERFORMANCE:
+-------------------------
